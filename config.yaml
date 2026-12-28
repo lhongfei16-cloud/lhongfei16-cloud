@@ -490,19 +490,19 @@ proxy-groups:
 - name: WARP
   type: fallback
   proxies:
-  - WARP-JP-RELAY
-  - WARP-HK-RELAY
   - WARP-DIRECT-1
   - WARP-DIRECT-2
   - WARP-DIRECT-3
+  - WARP-JP-RELAY
+  - WARP-HK-RELAY
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   lazy: false
 - name: MAIN
   type: select
   proxies:
-  - ASIA-AUTO
   - WARP
+  - ASIA-AUTO
   - DIRECT
 rules:
 - GEOIP,CN,DIRECT,no-resolve
