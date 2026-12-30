@@ -1,4 +1,4 @@
-# Free-net config built 2026-12-30 CST. Asia nodes from public aggregation sources, delay-tested from RackNerd Los Angeles (not home broadband). Contains WARP private key - do not share publicly.
+# Free-net config built 2026-12-30 CST (socks5-first Asia lines). Asia nodes from public aggregation sources, delay-tested from RackNerd Los Angeles (not home broadband). Contains WARP private key - do not share publicly.
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -26,136 +26,68 @@ dns:
     geoip: true
     geoip-code: CN
 proxies:
-- cipher: aes-256-gcm
-  name: JP-01
-  password: '123456'
-  port: 5555
-  server: 8.216.17.189
-  type: ss
+- name: JP-01
+  type: socks5
+  server: 139.162.78.109
+  port: 1080
   udp: true
-- cipher: aes-256-gcm
-  name: JP-02
-  password: '123456'
-  port: 5555
-  server: 8.216.14.94
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP-03
-  password: '123456'
-  port: 5555
-  server: 8.216.9.217
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: HK-01
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: SG-01
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
-  type: ss
-- name: JP-04
-  server: 43.130.226.85
-  port: 443
-  type: ss
-  cipher: aes-256-gcm
-  password: Asd1234567@
-  udp: true
-- cipher: aes-256-gcm
-  name: SG-02
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-- cipher: aes-256-gcm
-  name: SG-03
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- cipher: aes-256-gcm
-  name: SG-04
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-05
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-  udp: true
-- name: KR-01
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
-- name: JP-06
-  password: EGJDy5Kg
-  port: 42000
+- name: JP-02
+  type: socks5
   server: 103.248.150.50
-  type: socks5
-  username: paZFN3JA
-  udp: true
-- name: JP-07
-  password: ZWCdC3C1
   port: 42000
-  server: 103.248.150.166
-  skip-cert-verify: true
+  udp: true
+  username: paZFN3JA
+  password: EGJDy5Kg
+- name: JP-03
   type: socks5
+  server: 103.248.150.166
+  port: 42000
+  udp: true
   username: x0dM1dTw
+  password: ZWCdC3C1
+- name: KR-01
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
   udp: true
-- name: SG-05
-  server: 13.212.95.128
-  port: 8443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- name: KR-02
+  type: socks5
+  server: 183.106.215.208
+  port: 1080
   udp: true
-- name: SG-06
-  network: ws
-  port: 45119
-  server: 138.2.102.168
-  tls: false
-  type: vless
-  uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
-  ws-opts:
-    headers:
-      Host: 138.2.102.168
-    path: /
-- name: JP-08
+- name: SG-01
+  type: socks5
+  server: 128.199.202.122
+  port: 1080
+  udp: true
+- name: JP-04
+  type: socks5
+  server: 101.36.104.239
+  port: 10808
+  udp: true
+- name: SG-02
+  type: socks5
+  server: 194.233.64.25
+  port: 1080
+  udp: true
+- name: JP-05
+  type: socks5
+  server: 101.36.104.46
+  port: 10808
+  udp: true
+- name: HK-01
+  type: socks5
+  server: 223.254.131.51
+  port: 10802
+  udp: true
+- name: JP-06
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-07
-  server: 95.40.61.101
-  port: 2105
-  type: vless
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  servername: makona.is
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: JP-09
+- name: JP-07
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: jpgmo101-cdn-route.couldflare-cdn.com
@@ -164,7 +96,7 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   udp: true
   sni: jpgmo101-cdn-route.couldflare-cdn.com
-- name: SG-08
+- name: SG-03
   port: 9443
   server: 149.88.99.209
   skip-cert-verify: true
@@ -172,167 +104,194 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: HK-02
-  network: ws
-  port: 80
-  server: 47.86.198.75
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
-- name: SG-09
+- name: SG-04
   port: 443
   server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-10
-  server: 13.212.95.128
-  port: 443
-  type: vless
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-  servername: reportstaging.spanasiacarrier.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- cipher: aes-256-gcm
-  name: JP-10
-  password: '123456'
-  port: 5555
-  server: 47.74.18.249
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: SG-11
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.9
-  type: ss
-- name: SG-12
+- name: SG-05
   port: 443
   server: 185.250.38.137
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- cipher: aes-256-gcm
-  name: JP-11
-  password: '123456'
-  port: 5555
-  server: 8.216.18.167
-  type: ss
-  udp: true
-- name: SG-13
+- name: SG-06
   port: 443
   server: 154.26.138.157
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-14
+- name: SG-07
   port: 443
   server: 154.26.138.229
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-15
+- name: SG-08
   port: 443
   server: 154.26.138.233
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-16
+- name: SG-09
   port: 443
   server: 154.26.138.244
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-17
+- name: SG-10
   port: 443
   server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-18
+- name: SG-11
   port: 443
   server: 154.26.138.246
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-19
+- name: SG-12
   port: 443
   server: 154.26.138.240
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-20
+- name: SG-13
   port: 443
   server: 154.26.138.78
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-21
+- name: SG-14
   port: 443
   server: 154.26.138.166
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-22
+- name: SG-15
   port: 443
   server: 154.26.139.29
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-23
+- name: SG-16
   port: 443
   server: 194.233.73.140
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-24
+- name: SG-17
   port: 443
   server: 154.26.139.24
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- cipher: aes-256-gcm
-  name: JP-12
-  password: '123456'
-  port: 5555
-  server: 8.216.18.189
-  type: ss
-  udp: true
-- name: SG-25
+- name: SG-18
   port: 443
   server: 154.26.138.253
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: SG-19
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-20
+  port: 443
+  server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-21
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-22
+  port: 443
+  server: 154.26.138.241
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-23
+  port: 443
+  server: 154.26.138.248
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-24
+  port: 443
+  server: 154.26.139.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-25
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-26
+  port: 443
+  server: 154.26.138.186
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-08
+  password: '123456'
+  port: 5555
+  server: 8.216.17.189
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-09
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-10
+  password: '123456'
+  port: 5555
+  server: 8.216.9.217
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: HK-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
 - name: WARP-JP-RELAY
   type: wireguard
   server: 162.159.195.12
@@ -412,29 +371,25 @@ proxy-groups:
   - JP-01
   - JP-02
   - JP-03
-  - HK-01
+  - KR-01
+  - KR-02
   - SG-01
   - JP-04
   - SG-02
-  - SG-03
-  - SG-04
   - JP-05
-  - KR-01
+  - HK-01
   - JP-06
   - JP-07
+  - SG-03
+  - SG-04
   - SG-05
   - SG-06
-  - JP-08
   - SG-07
-  - JP-09
   - SG-08
-  - HK-02
   - SG-09
   - SG-10
-  - JP-10
   - SG-11
   - SG-12
-  - JP-11
   - SG-13
   - SG-14
   - SG-15
@@ -447,8 +402,12 @@ proxy-groups:
   - SG-22
   - SG-23
   - SG-24
-  - JP-12
   - SG-25
+  - SG-26
+  - JP-08
+  - JP-09
+  - JP-10
+  - HK-02
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -456,8 +415,11 @@ proxy-groups:
 - name: JP-RELAY
   type: url-test
   proxies:
-  - JP-06
-  - JP-07
+  - JP-01
+  - JP-02
+  - JP-03
+  - JP-04
+  - JP-05
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
