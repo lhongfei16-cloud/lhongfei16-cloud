@@ -1,4 +1,4 @@
-# Free-net config built 2026-12-28 CST. Asia nodes from public aggregation sources, delay-tested from RackNerd Los Angeles (not home broadband). Contains WARP private key - do not share publicly.
+# Free-net config built 2026-12-30 CST. Asia nodes from public aggregation sources, delay-tested from RackNerd Los Angeles (not home broadband). Contains WARP private key - do not share publicly.
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -26,333 +26,309 @@ dns:
     geoip: true
     geoip-code: CN
 proxies:
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: SG-01
-  network: ws
-  port: 443
-  server: 172.66.0.172
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- client-fingerprint: chrome
-  name: SG-02
-  network: ws
-  port: 443
-  server: www.garmin.com
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: SG-03
-  network: ws
-  port: 443
-  server: www.hltv.org
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: SG-04
-  network: ws
-  port: 443
-  server: cu.877774.xyz
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: SG-05
-  network: ws
-  port: 443
-  server: 172.64.150.17
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
+- cipher: aes-256-gcm
+  name: JP-01
+  password: '123456'
+  port: 5555
+  server: 8.216.17.189
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-02
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-03
+  password: '123456'
+  port: 5555
+  server: 8.216.9.217
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: HK-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
   type: ss
-- cipher: aes-256-gcm
-  name: SG-06
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.9
-  type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: SG-07
+  name: SG-01
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.9
   type: ss
+- name: JP-04
+  server: 43.130.226.85
+  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: Asd1234567@
+  udp: true
 - cipher: aes-256-gcm
-  name: SG-08
+  name: SG-02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: SG-03
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: SG-09
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-- name: KR-01
-  server: 3.38.185.207
-  port: 443
-  type: trojan
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  sni: 3.38.185.207
-  skip-cert-verify: true
-  udp: true
-- cipher: aes-256-gcm
-  name: SG-10
+  name: SG-04
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
-- alterId: 0
-  cipher: auto
-  name: SG-11
-  port: 11371
-  server: 91.124.168.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: JP-05
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: JP-01
+- name: KR-01
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
+- name: JP-06
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+  udp: true
+- name: JP-07
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  skip-cert-verify: true
+  type: socks5
+  username: x0dM1dTw
+  udp: true
+- name: SG-05
+  server: 13.212.95.128
+  port: 8443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  udp: true
+- name: SG-06
+  network: ws
+  port: 45119
+  server: 138.2.102.168
+  tls: false
+  type: vless
+  uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
+  ws-opts:
+    headers:
+      Host: 138.2.102.168
+    path: /
+- name: JP-08
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: JP-02
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.66
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-  username: paZFN3JA
-  x-toolall-mihomo: true
-- name: SG-12
-  network: ws
-  port: 2053
-  server: 217.142.185.237
-  tls: false
+- name: SG-07
+  server: 95.40.61.101
+  port: 2105
   type: vless
-  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
-  ws-opts:
-    headers:
-      Host: 217.142.185.237
-    path: /
-- name: SG-13
-  network: ws
-  port: 443
-  server: 213.35.126.38
-  tls: false
-  type: vless
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
-  ws-opts:
-    headers:
-      Host: 213.35.126.38
-    path: /
-- cipher: aes-256-gcm
-  name: JP-03
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
+  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+    short-id: c6c33208
+  servername: makona.is
+  client-fingerprint: chrome
+  network: tcp
   udp: true
-- name: JP-04
+- name: JP-09
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: jpgmo101-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  udp: true
   sni: jpgmo101-cdn-route.couldflare-cdn.com
-  sub_tag: R002-260618
+- name: SG-08
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: SG-14
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: HK-02
+  network: ws
+  port: 80
+  server: 47.86.198.75
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- name: SG-09
   port: 443
   server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-15
+- name: SG-10
+  server: 13.212.95.128
   port: 443
-  server: 154.26.138.78
-  skip-cert-verify: true
+  type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   tls: true
-  type: http
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+  servername: reportstaging.spanasiacarrier.com
+  client-fingerprint: chrome
+  network: tcp
   udp: true
-- name: SG-16
-  port: 443
-  server: 154.26.138.240
-  skip-cert-verify: true
-  tls: true
-  type: http
+- cipher: aes-256-gcm
+  name: JP-10
+  password: '123456'
+  port: 5555
+  server: 47.74.18.249
+  type: ss
   udp: true
-- name: SG-17
+- cipher: aes-256-gcm
+  name: SG-11
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.9
+  type: ss
+- name: SG-12
   port: 443
-  server: 154.26.138.236
+  server: 185.250.38.137
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - cipher: aes-256-gcm
-  name: JP-05
+  name: JP-11
   password: '123456'
   port: 5555
-  server: 8.216.17.189
+  server: 8.216.18.167
   type: ss
   udp: true
-- name: SG-18
-  port: 443
-  server: 154.26.139.23
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG-19
+- name: SG-13
   port: 443
   server: 154.26.138.157
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-20
-  port: 443
-  server: 154.26.138.186
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG-21
-  port: 443
-  server: 154.26.139.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG-22
-  port: 443
-  server: 154.26.138.233
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG-23
-  port: 443
-  server: 154.26.138.253
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG-24
-  port: 443
-  server: 154.26.138.248
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG-25
+- name: SG-14
   port: 443
   server: 154.26.138.229
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-26
+- name: SG-15
   port: 443
-  server: 154.26.139.29
+  server: 154.26.138.233
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-27
-  port: 443
-  server: 154.26.138.241
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG-28
-  port: 443
-  server: 154.26.138.166
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG-29
-  port: 443
-  server: 154.26.138.216
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG-30
+- name: SG-16
   port: 443
   server: 154.26.138.244
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-31
+- name: SG-17
   port: 443
-  server: 154.26.138.249
+  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-32
+- name: SG-18
   port: 443
   server: 154.26.138.246
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: SG-33
+- name: SG-19
+  port: 443
+  server: 154.26.138.240
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-20
+  port: 443
+  server: 154.26.138.78
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-21
+  port: 443
+  server: 154.26.138.166
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-22
+  port: 443
+  server: 154.26.139.29
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-23
   port: 443
   server: 194.233.73.140
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG-24
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- cipher: aes-256-gcm
+  name: JP-12
+  password: '123456'
+  port: 5555
+  server: 8.216.18.189
+  type: ss
+  udp: true
+- name: SG-25
+  port: 443
+  server: 154.26.138.253
   skip-cert-verify: true
   tls: true
   type: http
@@ -403,7 +379,7 @@ proxies:
   - 1.0.0.1
 - name: WARP-DIRECT-2
   type: wireguard
-  server: 162.159.192.68
+  server: 162.159.192.121
   port: 2408
   ip: 172.16.0.2
   ipv6: 2606:4700:110:85d8:cf7f:44d8:c901:2d7c
@@ -433,30 +409,37 @@ proxy-groups:
 - name: ASIA-AUTO
   type: url-test
   proxies:
+  - JP-01
+  - JP-02
+  - JP-03
+  - HK-01
   - SG-01
+  - JP-04
   - SG-02
   - SG-03
   - SG-04
-  - SG-05
-  - HK-01
-  - SG-06
-  - SG-07
-  - SG-08
-  - SG-09
+  - JP-05
   - KR-01
+  - JP-06
+  - JP-07
+  - SG-05
+  - SG-06
+  - JP-08
+  - SG-07
+  - JP-09
+  - SG-08
+  - HK-02
+  - SG-09
   - SG-10
+  - JP-10
   - SG-11
-  - JP-01
-  - JP-02
   - SG-12
+  - JP-11
   - SG-13
-  - JP-03
-  - JP-04
   - SG-14
   - SG-15
   - SG-16
   - SG-17
-  - JP-05
   - SG-18
   - SG-19
   - SG-20
@@ -464,15 +447,8 @@ proxy-groups:
   - SG-22
   - SG-23
   - SG-24
+  - JP-12
   - SG-25
-  - SG-26
-  - SG-27
-  - SG-28
-  - SG-29
-  - SG-30
-  - SG-31
-  - SG-32
-  - SG-33
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -480,9 +456,8 @@ proxy-groups:
 - name: JP-RELAY
   type: url-test
   proxies:
-  - JP-02
-  - JP-03
-  - JP-05
+  - JP-06
+  - JP-07
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
