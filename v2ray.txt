@@ -1,6 +1,6 @@
 [
  {
-  "remarks": "JP-01",
+  "remarks": "JP-01-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -59,7 +59,7 @@
   }
  },
  {
-  "remarks": "JP-02",
+  "remarks": "JP-02-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -124,7 +124,7 @@
   }
  },
  {
-  "remarks": "JP-03",
+  "remarks": "JP-03-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -183,7 +183,7 @@
   }
  },
  {
-  "remarks": "JP-04",
+  "remarks": "JP-04-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -248,7 +248,7 @@
   }
  },
  {
-  "remarks": "KR-01",
+  "remarks": "KR-01-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -307,7 +307,7 @@
   }
  },
  {
-  "remarks": "JP-05",
+  "remarks": "JP-05-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -372,7 +372,7 @@
   }
  },
  {
-  "remarks": "JP-06",
+  "remarks": "JP-06-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -431,7 +431,7 @@
   }
  },
  {
-  "remarks": "SG-01",
+  "remarks": "SG-01-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -490,7 +490,7 @@
   }
  },
  {
-  "remarks": "HK-01",
+  "remarks": "HK-01-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -555,7 +555,7 @@
   }
  },
  {
-  "remarks": "SG-02",
+  "remarks": "SG-02-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -620,7 +620,7 @@
   }
  },
  {
-  "remarks": "HK-02",
+  "remarks": "HK-02-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -685,7 +685,7 @@
   }
  },
  {
-  "remarks": "SG-03",
+  "remarks": "SG-03-SOCKS5",
   "log": {
    "loglevel": "warning"
   },
@@ -744,7 +744,7 @@
   }
  },
  {
-  "remarks": "HK-03",
+  "remarks": "HK-03-HTTP",
   "log": {
    "loglevel": "warning"
   },
@@ -803,7 +803,7 @@
   }
  },
  {
-  "remarks": "HK-04",
+  "remarks": "HK-04-HTTP",
   "log": {
    "loglevel": "warning"
   },
@@ -862,7 +862,7 @@
   }
  },
  {
-  "remarks": "JP-07",
+  "remarks": "JP-07-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -929,7 +929,7 @@
   }
  },
  {
-  "remarks": "SG-04",
+  "remarks": "SG-04-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -996,7 +996,7 @@
   }
  },
  {
-  "remarks": "SG-05",
+  "remarks": "SG-05-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1063,7 +1063,7 @@
   }
  },
  {
-  "remarks": "SG-06",
+  "remarks": "SG-06-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1130,7 +1130,7 @@
   }
  },
  {
-  "remarks": "SG-07",
+  "remarks": "SG-07-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1197,7 +1197,7 @@
   }
  },
  {
-  "remarks": "SG-08",
+  "remarks": "SG-08-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1264,7 +1264,7 @@
   }
  },
  {
-  "remarks": "SG-09",
+  "remarks": "SG-09-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1331,7 +1331,7 @@
   }
  },
  {
-  "remarks": "SG-10",
+  "remarks": "SG-10-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1398,7 +1398,7 @@
   }
  },
  {
-  "remarks": "SG-11",
+  "remarks": "SG-11-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1465,7 +1465,7 @@
   }
  },
  {
-  "remarks": "SG-12",
+  "remarks": "SG-12-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1532,7 +1532,7 @@
   }
  },
  {
-  "remarks": "SG-13",
+  "remarks": "SG-13-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1599,7 +1599,7 @@
   }
  },
  {
-  "remarks": "SG-14",
+  "remarks": "SG-14-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1666,7 +1666,7 @@
   }
  },
  {
-  "remarks": "SG-15",
+  "remarks": "SG-15-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1733,7 +1733,7 @@
   }
  },
  {
-  "remarks": "SG-16",
+  "remarks": "SG-16-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1800,7 +1800,7 @@
   }
  },
  {
-  "remarks": "SG-17",
+  "remarks": "SG-17-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1867,7 +1867,7 @@
   }
  },
  {
-  "remarks": "SG-18",
+  "remarks": "SG-18-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -1934,7 +1934,7 @@
   }
  },
  {
-  "remarks": "JP-08",
+  "remarks": "JP-08-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -2007,7 +2007,7 @@
   }
  },
  {
-  "remarks": "SG-19",
+  "remarks": "SG-19-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -2074,7 +2074,7 @@
   }
  },
  {
-  "remarks": "SG-20",
+  "remarks": "SG-20-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -2141,7 +2141,7 @@
   }
  },
  {
-  "remarks": "SG-21",
+  "remarks": "SG-21-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -2208,7 +2208,7 @@
   }
  },
  {
-  "remarks": "SG-22",
+  "remarks": "SG-22-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -2275,7 +2275,7 @@
   }
  },
  {
-  "remarks": "SG-23",
+  "remarks": "SG-23-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -2342,7 +2342,7 @@
   }
  },
  {
-  "remarks": "SG-24",
+  "remarks": "SG-24-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -2409,7 +2409,7 @@
   }
  },
  {
-  "remarks": "SG-25",
+  "remarks": "SG-25-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -2476,7 +2476,7 @@
   }
  },
  {
-  "remarks": "SG-26",
+  "remarks": "SG-26-HTTPS",
   "log": {
    "loglevel": "warning"
   },
@@ -2543,7 +2543,7 @@
   }
  },
  {
-  "remarks": "SG-27",
+  "remarks": "SG-27-HTTP",
   "log": {
    "loglevel": "warning"
   },
