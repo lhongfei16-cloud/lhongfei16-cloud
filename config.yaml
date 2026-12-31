@@ -32,90 +32,111 @@ proxies:
   port: 1080
   udp: true
 - name: JP-02
-  type: socks5
+  password: EGJDy5Kg
+  port: 42000
   server: 103.248.150.50
-  port: 42000
-  udp: true
+  type: socks5
   username: paZFN3JA
-  password: EGJDy5Kg
+  udp: true
 - name: JP-03
-  type: socks5
-  server: 103.248.150.66
+  password: ZWCdC3C1
   port: 42000
-  udp: true
-  username: paZFN3JA
-  password: EGJDy5Kg
-- name: KR-01
+  server: 103.248.150.166
+  skip-cert-verify: true
   type: socks5
-  server: 121.169.46.116
-  port: 1090
+  username: x0dM1dTw
   udp: true
 - name: SG-01
+  type: socks5
+  server: 128.199.202.122
+  port: 1080
+  udp: true
+- name: HK-01
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  skip-cert-verify: true
+  type: socks5
+  username: socks
+  udp: true
+- name: SG-02
   type: socks5
   server: 66.80.2.252
   port: 62000
   udp: true
   username: usereb7d
   password: c0a34a
-- name: KR-02
+- name: JP-04
+  type: socks5
+  server: 101.36.104.46
+  port: 10808
+  udp: true
+- name: KR-01
   type: socks5
   server: 183.106.215.208
   port: 1080
   udp: true
-- name: JP-04
+- name: KR-02
+  type: socks5
+  server: 121.169.46.116
+  port: 1090
+  udp: true
+- name: JP-05
   type: socks5
   server: 101.36.104.239
   port: 10808
   udp: true
-- name: JP-05
+- name: JP-06
+  type: socks5
+  server: 92.62.73.8
+  port: 1080
+  udp: true
+- name: HK-02
+  type: http
+  server: 34.96.238.40
+  port: 8080
+- name: HK-03
+  type: http
+  server: 43.99.60.244
+  port: 8089
+- name: JP-07
   port: 443
   server: 18.182.134.122
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: HK-01
-  type: http
-  server: 43.99.60.244
-  port: 8089
-- name: SG-02
-  port: 443
-  server: 154.26.138.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: SG-03
   port: 443
-  server: 154.26.138.233
+  server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-04
   port: 443
-  server: 154.26.138.78
+  server: 154.26.138.241
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-05
   port: 443
-  server: 154.26.139.7
+  server: 154.26.139.29
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-06
   port: 443
-  server: 194.233.73.140
+  server: 154.26.138.216
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-07
   port: 443
-  server: 154.26.138.229
+  server: 154.26.138.157
   skip-cert-verify: true
   tls: true
   type: http
@@ -129,105 +150,114 @@ proxies:
   udp: true
 - name: SG-09
   port: 443
-  server: 154.26.138.166
+  server: 154.26.138.246
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-10
   port: 443
-  server: 154.26.139.24
+  server: 154.26.138.166
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-11
   port: 443
-  server: 154.26.139.29
+  server: 154.26.138.229
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-12
   port: 443
-  server: 154.26.138.241
+  server: 194.233.73.140
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-13
   port: 443
-  server: 154.26.139.14
+  server: 154.26.138.248
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-14
   port: 443
-  server: 154.26.138.246
+  server: 154.26.138.233
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-15
   port: 443
-  server: 154.26.138.253
+  server: 154.26.138.240
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-16
   port: 443
-  server: 154.26.138.249
+  server: 154.26.138.78
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-17
   port: 443
-  server: 154.26.138.244
+  server: 154.26.138.253
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-18
   port: 443
-  server: 154.26.139.27
+  server: 154.26.138.244
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-19
   port: 443
-  server: 154.26.138.186
+  server: 154.26.139.27
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-20
   port: 443
-  server: 185.250.38.135
+  server: 154.26.138.186
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+- name: JP-08
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  sni: jpgmo101-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - name: SG-21
   port: 443
-  server: 154.26.138.248
+  server: 154.26.138.249
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-22
   port: 443
-  server: 154.26.138.216
+  server: 154.26.139.7
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - name: SG-23
   port: 443
-  server: 154.26.138.240
+  server: 154.26.139.14
   skip-cert-verify: true
   tls: true
   type: http
@@ -239,6 +269,17 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: SG-25
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: KR-03
+  type: http
+  server: 220.81.123.23
+  port: 48678
 - name: WARP-JP-RELAY
   type: wireguard
   server: 162.159.195.12
@@ -318,10 +359,14 @@ proxy-groups:
   - JP-01
   - JP-02
   - JP-03
-  - KR-01
   - SG-01
-  - KR-02
+  - HK-01
+  - SG-02
   - JP-04
+  - KR-01
+  - KR-02
+  - JP-05
+  - JP-06
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -332,13 +377,17 @@ proxy-groups:
   - JP-01
   - JP-02
   - JP-03
-  - KR-01
   - SG-01
-  - KR-02
-  - JP-04
-  - JP-05
   - HK-01
   - SG-02
+  - JP-04
+  - KR-01
+  - KR-02
+  - JP-05
+  - JP-06
+  - HK-02
+  - HK-03
+  - JP-07
   - SG-03
   - SG-04
   - SG-05
@@ -357,10 +406,13 @@ proxy-groups:
   - SG-18
   - SG-19
   - SG-20
+  - JP-08
   - SG-21
   - SG-22
   - SG-23
   - SG-24
+  - SG-25
+  - KR-03
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
@@ -370,6 +422,7 @@ proxy-groups:
   proxies:
   - JP-02
   - JP-03
+  - JP-06
   url: https://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 50
