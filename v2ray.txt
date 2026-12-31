@@ -1,1 +1,2604 @@
-c29ja3M6Ly8xMzkuMTYyLjc4LjEwOToxMDgwI0pQLTAxCnNvY2tzOi8vcGFaRk4zSkE6RUdKRHk1S2dAMTAzLjI0OC4xNTAuNTA6NDIwMDAjSlAtMDIKc29ja3M6Ly94MGRNMWRUdzpaV0NkQzNDMUAxMDMuMjQ4LjE1MC4xNjY6NDIwMDAjSlAtMDMKc29ja3M6Ly8xMjguMTk5LjIwMi4xMjI6MTA4MCNTRy0wMQpzb2NrczovL3NvY2tzOnBMQmdaMm1PV0RvcHZUSTZDVVd1NVprSUAyLjI2LjIwNC40NjozMTAwMyNISy0wMQpzb2NrczovL3VzZXJlYjdkOmMwYTM0YUA2Ni44MC4yLjI1Mjo2MjAwMCNTRy0wMgpzb2NrczovLzEwMS4zNi4xMDQuNDY6MTA4MDgjSlAtMDQKc29ja3M6Ly8xODMuMTA2LjIxNS4yMDg6MTA4MCNLUi0wMQpzb2NrczovLzEyMS4xNjkuNDYuMTE2OjEwOTAjS1ItMDIKc29ja3M6Ly8xMDEuMzYuMTA0LjIzOToxMDgwOCNKUC0wNQpzb2NrczovLzkyLjYyLjczLjg6MTA4MCNKUC0wNgpodHRwOi8vMzQuOTYuMjM4LjQwOjgwODAjSEstMDIKaHR0cDovLzQzLjk5LjYwLjI0NDo4MDg5I0hLLTAzCmh0dHBzOi8vMTguMTgyLjEzNC4xMjI6NDQzI0pQLTA3Cmh0dHBzOi8vMTg1LjI1MC4zOC4xMzU6NDQzI1NHLTAzCmh0dHBzOi8vMTU0LjI2LjEzOC4yNDE6NDQzI1NHLTA0Cmh0dHBzOi8vMTU0LjI2LjEzOS4yOTo0NDMjU0ctMDUKaHR0cHM6Ly8xNTQuMjYuMTM4LjIxNjo0NDMjU0ctMDYKaHR0cHM6Ly8xNTQuMjYuMTM4LjE1Nzo0NDMjU0ctMDcKaHR0cHM6Ly8xNTQuMjYuMTM4LjIzNjo0NDMjU0ctMDgKaHR0cHM6Ly8xNTQuMjYuMTM4LjI0Njo0NDMjU0ctMDkKaHR0cHM6Ly8xNTQuMjYuMTM4LjE2Njo0NDMjU0ctMTAKaHR0cHM6Ly8xNTQuMjYuMTM4LjIyOTo0NDMjU0ctMTEKaHR0cHM6Ly8xOTQuMjMzLjczLjE0MDo0NDMjU0ctMTIKaHR0cHM6Ly8xNTQuMjYuMTM4LjI0ODo0NDMjU0ctMTMKaHR0cHM6Ly8xNTQuMjYuMTM4LjIzMzo0NDMjU0ctMTQKaHR0cHM6Ly8xNTQuMjYuMTM4LjI0MDo0NDMjU0ctMTUKaHR0cHM6Ly8xNTQuMjYuMTM4Ljc4OjQ0MyNTRy0xNgpodHRwczovLzE1NC4yNi4xMzguMjUzOjQ0MyNTRy0xNwpodHRwczovLzE1NC4yNi4xMzguMjQ0OjQ0MyNTRy0xOApodHRwczovLzE1NC4yNi4xMzkuMjc6NDQzI1NHLTE5Cmh0dHBzOi8vMTU0LjI2LjEzOC4xODY6NDQzI1NHLTIwCmh0dHBzOi8vbXJ3ZGZOVEQ4TTc5TEN1a0NpZWxkcnFaV3FzJTNEOmV4YXhncWtLa2QwVEFNckN4ZW9uV2clM0QlM0RAanBnbW8xMDEtY2RuLXJvdXRlLmNvdWxkZmxhcmUtY2RuLmNvbTo0NDMjSlAtMDgKaHR0cHM6Ly8xNTQuMjYuMTM4LjI0OTo0NDMjU0ctMjEKaHR0cHM6Ly8xNTQuMjYuMTM5Ljc6NDQzI1NHLTIyCmh0dHBzOi8vMTU0LjI2LjEzOS4xNDo0NDMjU0ctMjMKaHR0cHM6Ly8xODUuMjUwLjM4LjEzNzo0NDMjU0ctMjQKaHR0cHM6Ly8xNTQuMjYuMTM5LjI0OjQ0MyNTRy0yNQpodHRwOi8vMjIwLjgxLjEyMy4yMzo0ODY3OCNLUi0wMwo=
+[
+ {
+  "remarks": "JP-01",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "101.36.104.46",
+       "port": 10808
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "JP-02",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "103.248.150.66",
+       "port": 42000,
+       "users": [
+        {
+         "user": "paZFN3JA",
+         "pass": "EGJDy5Kg"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "JP-03",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "139.162.78.109",
+       "port": 1080
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "JP-04",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "103.248.150.166",
+       "port": 42000,
+       "users": [
+        {
+         "user": "x0dM1dTw",
+         "pass": "ZWCdC3C1"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "KR-01",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "183.106.215.208",
+       "port": 1080
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "JP-05",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "103.248.150.50",
+       "port": 42000,
+       "users": [
+        {
+         "user": "paZFN3JA",
+         "pass": "EGJDy5Kg"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "JP-06",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "101.36.104.239",
+       "port": 10808
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-01",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "128.199.202.122",
+       "port": 1080
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "HK-01",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "2.26.204.46",
+       "port": 31003,
+       "users": [
+        {
+         "user": "socks",
+         "pass": "pLBgZ2mOWDopvTI6CUWu5ZkI"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-02",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "66.80.2.252",
+       "port": 62000,
+       "users": [
+        {
+         "user": "usereb7d",
+         "pass": "c0a34a"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "HK-02",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "8.210.157.145",
+       "port": 6666,
+       "users": [
+        {
+         "user": "6666",
+         "pass": "6666"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-03",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "socks",
+    "settings": {
+     "servers": [
+      {
+       "address": "111.119.162.248",
+       "port": 10910
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "HK-03",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "34.96.238.40",
+       "port": 8080
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "HK-04",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "43.99.60.244",
+       "port": 8089
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "JP-07",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "18.182.134.122",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "18.182.134.122",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-04",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.186",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.186",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-05",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.229",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.229",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-06",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.241",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.241",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-07",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.216",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.216",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-08",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.139.24",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.139.24",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-09",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.236",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.236",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-10",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.233",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.233",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-11",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.139.7",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.139.7",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-12",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.139.14",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.139.14",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-13",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.78",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.78",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-14",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.253",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.253",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-15",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "194.233.73.140",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "194.233.73.140",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-16",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.248",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.248",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-17",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.244",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.244",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-18",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.240",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.240",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "JP-08",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "jpgmo101-cdn-route.couldflare-cdn.com",
+       "port": 443,
+       "users": [
+        {
+         "user": "mrwdfNTD8M79LCukCieldrqZWqs=",
+         "pass": "exaxgqkKkd0TAMrCxeonWg=="
+        }
+       ]
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "jpgmo101-cdn-route.couldflare-cdn.com",
+      "allowInsecure": false
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-19",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.246",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.246",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-20",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.166",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.166",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-21",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "185.250.38.137",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "185.250.38.137",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-22",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.139.27",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.139.27",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-23",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.157",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.157",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-24",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.139.29",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.139.29",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-25",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "185.250.38.135",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "185.250.38.135",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-26",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "154.26.138.249",
+       "port": 443
+      }
+     ]
+    },
+    "streamSettings": {
+     "network": "tcp",
+     "security": "tls",
+     "tlsSettings": {
+      "serverName": "154.26.138.249",
+      "allowInsecure": true
+     }
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ },
+ {
+  "remarks": "SG-27",
+  "log": {
+   "loglevel": "warning"
+  },
+  "inbounds": [
+   {
+    "tag": "socks-in",
+    "listen": "127.0.0.1",
+    "port": 10808,
+    "protocol": "socks",
+    "settings": {
+     "udp": true
+    },
+    "sniffing": {
+     "enabled": true,
+     "destOverride": [
+      "http",
+      "tls"
+     ],
+     "routeOnly": true
+    }
+   }
+  ],
+  "outbounds": [
+   {
+    "tag": "proxy",
+    "protocol": "http",
+    "settings": {
+     "servers": [
+      {
+       "address": "121.50.218.196",
+       "port": 8080
+      }
+     ]
+    }
+   },
+   {
+    "tag": "direct",
+    "protocol": "freedom"
+   },
+   {
+    "tag": "block",
+    "protocol": "blackhole"
+   }
+  ],
+  "routing": {
+   "domainStrategy": "AsIs",
+   "rules": [
+    {
+     "type": "field",
+     "ip": [
+      "geoip:private"
+     ],
+     "outboundTag": "direct"
+    }
+   ]
+  }
+ }
+]
